@@ -44,8 +44,8 @@
     },
     {
       "path": ".github/workflows/release-assets.yml",
-      "bytes": 11841,
-      "sha256": "b69651b74e3d23a12f2160ad1ab7890a4adb02a1219ac2fe349cf6f5d246f2c2"
+      "bytes": 8895,
+      "sha256": "223f35711ecf7ff7c8a13fbce168a54f6dc896ec412adc012a1d30e3f38170db"
     },
     {
       "path": ".gitignore",
@@ -59,8 +59,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 3861,
-      "sha256": "7744f9f09e88eed15178781ff2d4d218fafeefc22e0dbddef7fbad4b64e6016d"
+      "bytes": 2688,
+      "sha256": "50ad0abc5d9879a0cec5bb8ddb2c87d8168a13edad6dfda12de8a2c11b600c01"
     },
     {
       "path": "CITATION.cff",
@@ -109,8 +109,8 @@
     },
     {
       "path": "MEDIA_LICENSE.md",
-      "bytes": 2213,
-      "sha256": "94d40db351a31b6c9a05373001b8cb41eabcd6aa7ded22ad2d87b37c4ec6e3b8"
+      "bytes": 727,
+      "sha256": "89eb2ad6918782007f474e8c4aa7ed6bc261a942189123d4e310f6538c2583ec"
     },
     {
       "path": "MODEL_LICENSES.md",
@@ -129,18 +129,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 18413,
-      "sha256": "96749aa4e0964cfcffe015348f420b0fd62beeab7c61a004ad3ad8ea91085bc0"
+      "bytes": 17311,
+      "sha256": "e8a48eada1158d654a4b6c06c0274776543881c423a0c6a7c0986c3a3d3a4c23"
     },
     {
       "path": "README_EN.md",
-      "bytes": 9759,
-      "sha256": "66d972629c614441224cd90a23c175cea796d473bc2cf7510c9d5c14cfa5fcf4"
+      "bytes": 8524,
+      "sha256": "3340bfc010858ccb82fabf99a182ddf950bda3a27ac5747aa241d552f8051fb4"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "bytes": 2262,
-      "sha256": "b1dbb836105b946ab93fe83be4991e512d862bae701192541378f23f4472d5d2"
+      "bytes": 1759,
+      "sha256": "38d00b33408ec38e5618fb6867c7f922ed2161720995ac63d7dbb73e96fd7c63"
     },
     {
       "path": "ROADMAP.md",
@@ -2869,13 +2869,13 @@
     },
     {
       "path": "assets/README.md",
-      "bytes": 605,
-      "sha256": "14846ae1279190d7fce7f3c444acfcd1ea58e95eb883d401ea523192a24bd7f0"
+      "bytes": 493,
+      "sha256": "cdac00d789738f2bb718d4b55f1ebf55fbd6439545a7246263b76c8be791a7b3"
     },
     {
       "path": "assets/SHA256SUMS.txt",
-      "bytes": 1110,
-      "sha256": "c14aa4673e7bb6c15f4626d7876d7278532a3cf003389fa90cad7259cc5c30b9"
+      "bytes": 764,
+      "sha256": "7db68f49e45a8b69a28d46c13ccfa5385b88d1a571bcf8de75635ee4616f3476"
     },
     {
       "path": "assets/competition/booth-overview.webp",
@@ -2886,21 +2886,6 @@
       "path": "assets/competition/booth-posters.webp",
       "bytes": 115894,
       "sha256": "d31b8784995b6ae5faa6be0b2e270b398e295b1230b62e61868ba04dc660854d"
-    },
-    {
-      "path": "assets/competition/certificate-national-finals-second-prize.png",
-      "bytes": 1760987,
-      "sha256": "1540514ba2ade7323d43f923dafd7eb6633214b7386d33473f062037a2ec3c57"
-    },
-    {
-      "path": "assets/competition/certificate-national-preliminary-special-prize.png",
-      "bytes": 1724562,
-      "sha256": "4ab5d0bda38e390172fa99babbef60b5673d48e4aa45560e0ec630fb90c00513"
-    },
-    {
-      "path": "assets/competition/team-photo.webp",
-      "bytes": 395216,
-      "sha256": "52b68289cae561fd0e2696935acdc3c7c709f5d18a452d2f60f97f7b6bc5b51d"
     },
     {
       "path": "assets/diagrams/runtime-host-ledgers.svg",
@@ -3229,18 +3214,18 @@
     },
     {
       "path": "docs/08-demo/video-chapters.md",
-      "bytes": 3005,
-      "sha256": "bb1f1afa798610e4a9d545d2cfe8469c760787ddec4ed3a7394253b1a98f2ec6"
+      "bytes": 2690,
+      "sha256": "bcf58eeea84869911678d9c0dc6ec1fd35410ce2a62f1949c42000135857d0ed"
     },
     {
       "path": "docs/09-competition/awards.md",
-      "bytes": 995,
-      "sha256": "37e000e138d694da37cf956f05ee38e15b9ca59e32740c476cfea3505ba0cd6c"
+      "bytes": 426,
+      "sha256": "88fdfb7ac265a37dc5205d24292e0937bd0af41205217efde75097d97ab9a9b2"
     },
     {
       "path": "docs/09-competition/gallery.md",
-      "bytes": 1331,
-      "sha256": "9cb31012e916f64ed8103ce328965b196b6dd98f3fd45bd086461a2c5ce98637"
+      "bytes": 460,
+      "sha256": "192fe2525da3c9e510120843e12569aa0060fb491b83de8160707058f1a40108"
     },
     {
       "path": "docs/09-competition/submission-overview.md",
@@ -7888,14 +7873,14 @@
       "sha256": "e396efcf1168c0bf6b6a219f0fb6745046c39a8835238bfdbafd2cacc2b2c73c"
     },
     {
-      "path": "release-manifests/v1.0.2/RELEASE_ASSETS.json",
-      "bytes": 3958,
-      "sha256": "39808953e3637d0d6718c6fe1c1bceddc63df4f6ee248d6a16b898f3fa2000da"
+      "path": "release-manifests/v1.0.3/RELEASE_ASSETS.json",
+      "bytes": 3180,
+      "sha256": "e0a3c41a1cd7d220a1017250bc15a28bbe057c91c87717cc32ba2d566a2321e5"
     },
     {
-      "path": "release-manifests/v1.0.2/SHA256SUMS.txt.sha256",
+      "path": "release-manifests/v1.0.3/SHA256SUMS.txt.sha256",
       "bytes": 81,
-      "sha256": "e807aabc61c574592bf9517c587085b82200cc7d9b82176ae2b4613aa22c5136"
+      "sha256": "69d1f212517845abd7c03fc4fc1fb15f27ec8be9c4ab37fe8094a7ce296718dc"
     },
     {
       "path": "tests/c/test_forge200_runtime_bounds.c",
@@ -7919,8 +7904,8 @@
     },
     {
       "path": "tests/test_media_contract.py",
-      "bytes": 1817,
-      "sha256": "3052b8281d692371ce2bb5a1760a1c780bb714089dd935b3e59a0eeecee30aac"
+      "bytes": 1133,
+      "sha256": "db9bc2df4f0a6339f41e77b6d6344f72703041309d8fa7a916b0a55a4c6d4acd"
     },
     {
       "path": "tests/test_public_ledgers.py",
@@ -7950,7 +7935,7 @@
     {
       "path": "tools/build_sbom.py",
       "bytes": 8672,
-      "sha256": "315d0c536c038296c05b9c34162a4a1364eeb1923a4f2348138ef738a2639691"
+      "sha256": "07790f7ccac771096fbfd95b13a6269eb878868d07f883b1d58de0f9e9fd0d4e"
     },
     {
       "path": "tools/check_local_links.py",
@@ -7980,9 +7965,9 @@
     {
       "path": "tools/verify_release.py",
       "bytes": 18023,
-      "sha256": "1e8caac0ace0c67306d3301f491ed743a84c28ef42cbd25f776a80f46f3b9155"
+      "sha256": "cb60d1f55bddb09a1e2208d0420ee159f5bc6bb270801c05095b8c78088d5662"
     }
   ],
-  "file_count": 1596,
-  "total_bytes": 38333162
+  "file_count": 1593,
+  "total_bytes": 34440277
 }

@@ -199,8 +199,8 @@ def main() -> int:
         "spdxVersion": "SPDX-2.3",
         "dataLicense": "CC0-1.0",
         "SPDXID": "SPDXRef-DOCUMENT",
-        "name": "Lab-Sentinel-CIMC2026-v1.0.2-file-inventory",
-        "documentNamespace": "https://github.com/Xiaomiju-x/Lab-Sentinel-CIMC2026/sbom/v1.0.2",
+        "name": "Lab-Sentinel-CIMC2026-v1.0.3-file-inventory",
+        "documentNamespace": "https://github.com/Xiaomiju-x/Lab-Sentinel-CIMC2026/sbom/v1.0.3",
         "creationInfo": {
             "created": CREATED,
             "creators": ["Tool: Lab-Sentinel-build_sbom.py"],

@@ -8,6 +8,5 @@
   GitHub Releases.
 
 Do not replace these files with raw phone media. The raw sources contained EXIF
-and/or container location/device metadata. The team portrait is an archival,
-identifier-redacted derivative; portrait rights remain with the people shown.
+and/or container location/device metadata.
 See `MEDIA_LICENSE.md`.

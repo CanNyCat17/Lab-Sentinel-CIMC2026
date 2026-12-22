@@ -58,10 +58,10 @@ Lab-Sentinel 是一套面向集成电路材料研发的单芯片边缘 AI 工艺
 
 - [五分钟演示的分章、观察点、源码入口和真实性边界](docs/08-demo/video-chapters.md)
 - [原型机 30 秒绕机导览](docs/08-demo/prototype-tour.md)
-- [v1.0.2 完整公开影像：连续完整版、五个分章与团队合影](https://github.com/Xiaomiju-x/Lab-Sentinel-CIMC2026/releases/tag/v1.0.2)
+- [v1.0.3 技术演示：连续完整版、五个分章](https://github.com/Xiaomiju-x/Lab-Sentinel-CIMC2026/releases/tag/v1.0.3)
 - [v1.0.1 技术证据包：模型、合同与可复核回执](https://github.com/Xiaomiju-x/Lab-Sentinel-CIMC2026/releases/tag/v1.0.1)
 
-v1.0.2 提供内容完整的 5:06 连续版和五个分章；它们已经重新编码并移除 GPS、设备型号和拍摄系统元数据。团队合影保留人物与比赛现场，同时遮挡胸牌姓名、条码等标识并清除 EXIF/GPS。按项目维护者的明确归档要求，Release 另附醒目标注为 `privacy-sensitive` 的 ZIP，逐字节保存最初列出的 7 个源媒体；该 ZIP 可能保留精确位置、设备信息、可识别人像和胸牌内容，不进入 Git 历史，也不属于默认媒体许可。
+v1.0.3 提供内容完整的 5:06 连续版和五个分章；它们已经重新编码并移除 GPS、设备型号和拍摄系统元数据。
 
 ## 为什么做
 
@@ -220,22 +220,11 @@ python tools/verify_evidence.py
 | 全国初赛 | 2026 CIMC“西门子杯”工业硬件研发方向 · 题目二 | **特等奖** |
 | 全国决赛 | 2026 CIMC“西门子杯”工业硬件研发方向 · 题目二 | **国家二等奖** |
 
-<p align="center">
-  <img src="assets/competition/certificate-national-preliminary-special-prize.png" width="47%" alt="2026 CIMC 西门子杯全国初赛特等奖证书">
-  <img src="assets/competition/certificate-national-finals-second-prize.png" width="47%" alt="2026 CIMC 西门子杯全国总决赛二等奖证书">
-</p>
-
-> 两张证书为奖项的公开核验材料，保留证书编号与核验二维码；仅供项目履历与奖项真实性佐证，禁止冒用、篡改或用于身份仿冒。
-
 奖项是项目历程的一部分，但开源价值不依赖名次：代码、合同、失败回执、复现脚本和安全边界才是本仓库的技术承诺。
 
 <p align="center">
   <img src="assets/competition/booth-overview.webp" width="47%" alt="Lab-Sentinel CIMC competition booth">
   <img src="assets/competition/booth-posters.webp" width="47%" alt="Lab-Sentinel CIMC poster wall">
-</p>
-
-<p align="center">
-  <img src="assets/competition/team-photo.webp" width="95%" alt="Lab-Sentinel team at the 2026 CIMC national finals; visible badge identifiers are redacted">
 </p>
 
 更多隐私清理后的现场照片见[比赛画廊](docs/09-competition/gallery.md)。

@@ -8,7 +8,7 @@ on:
       tag:
         description: Release tag to verify
         required: true
-        default: v1.0.2
+        default: v1.0.3
       release_id:
         description: Optional draft Release ID for pre-publication verification
         required: false
@@ -88,7 +88,6 @@ jobs:
           import os
           import hashlib
           import json
-          import zipfile
 
           root = pathlib.Path(".")
           manifest = root / "SHA256SUMS.txt"
@@ -131,11 +130,8 @@ jobs:
                   "lab-sentinel-cimc2026-technical-evidence-v1.0.1.zip",
                   "lab-sentinel-cimc2026-technical-evidence-v1.0.1.zip.sha256",
               },
-              "v1.0.2": chapter_assets | {
+              "v1.0.3": chapter_assets | {
                   "00-full-demo-privacy-sanitized.mp4",
-                  "team-photo-sanitized.webp",
-                  "lab-sentinel-original-media-sources-privacy-sensitive-v1.0.2.zip",
-                  "lab-sentinel-original-media-sources-privacy-sensitive-v1.0.2.zip.sha256",
               },
           }
           release_tag = os.environ.get("RELEASE_TAG", "")
@@ -176,9 +172,9 @@ jobs:
                   if b"EXIF" in upper or b"XMP " in upper:
                       raise SystemExit(f"embedded metadata chunk in {name}")
 
-          if release_tag == "v1.0.2":
+          if release_tag == "v1.0.3":
               asset_contract = json.loads(
-                  pathlib.Path("../release-manifests/v1.0.2/RELEASE_ASSETS.json").read_text(
+                  pathlib.Path("../release-manifests/v1.0.3/RELEASE_ASSETS.json").read_text(
                       encoding="utf-8"
                   )
               )
@@ -202,53 +198,8 @@ jobs:
                   if sha256_path(asset_path) != item["sha256"]:
                       raise SystemExit(f"release asset contract digest mismatch: {item['name']}")
 
-              archive_path = root / "lab-sentinel-original-media-sources-privacy-sensitive-v1.0.2.zip"
-              original_names = {
-                  "1787058624071.jpg",
-                  "1787058624036.jpg",
-                  "1787058655297.jpg",
-                  "VID_20260815_170648.mp4",
-                  "Creation_Image_1786802492467_1.png",
-                  "1786800365415.jpg",
-                  "1786800365428.jpg",
-              }
-              expected_members = {
-                  "README_FIRST.md",
-                  "ORIGINAL_MEDIA_MANIFEST.json",
-                  *(f"originals/{name}" for name in original_names),
-              }
-              with zipfile.ZipFile(archive_path, "r") as archive:
-                  if archive.testzip() is not None:
-                      raise SystemExit("privacy-sensitive archive CRC failure")
-                  actual_members = set(archive.namelist())
-                  if actual_members != expected_members:
-                      raise SystemExit(
-                          "privacy-sensitive archive member mismatch: "
-                          f"missing={sorted(expected_members - actual_members)} "
-                          f"extra={sorted(actual_members - expected_members)}"
-                      )
-                  warning = archive.read("README_FIRST.md").decode("utf-8")
-                  if "privacy-sensitive" not in warning or "precise location" not in warning:
-                      raise SystemExit("privacy-sensitive archive warning is incomplete")
-                  inner_manifest = json.loads(archive.read("ORIGINAL_MEDIA_MANIFEST.json"))
-                  records = inner_manifest.get("files", [])
-                  if len(records) != 7:
-                      raise SystemExit("privacy-sensitive archive manifest count mismatch")
-                  for record in records:
-                      member = record["archive_path"]
-                      info = archive.getinfo(member)
-                      if info.file_size != record["bytes"]:
-                          raise SystemExit(f"privacy-sensitive archive size mismatch: {member}")
-                      digest = hashlib.sha256()
-                      with archive.open(info, "r") as handle:
-                          for chunk in iter(lambda: handle.read(8 * 1024 * 1024), b""):
-                              digest.update(chunk)
-                      if digest.hexdigest() != record["sha256"]:
-                          raise SystemExit(f"privacy-sensitive archive digest mismatch: {member}")
           PY
           sha256sum --check --strict SHA256SUMS.txt
           if [[ "${RELEASE_TAG}" == "v1.0.1" ]]; then
             sha256sum --check --strict lab-sentinel-cimc2026-technical-evidence-v1.0.1.zip.sha256
-          elif [[ "${RELEASE_TAG}" == "v1.0.2" ]]; then
-            sha256sum --check --strict lab-sentinel-original-media-sources-privacy-sensitive-v1.0.2.zip.sha256
           fi
